@@ -1,0 +1,123 @@
+
+# ==========================================
+# Python Virtual Environments
+# ==========================================
+.venv/
+venv/
+env/
+ENV/
+
+# ==========================================
+# Python Cache & Compiled Files
+# ==========================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.python-version
+
+# ==========================================
+# uv
+# ==========================================
+# Keep pyproject.toml and uv.lock committed
+# Do not ignore uv.lock
+
+# ==========================================
+# Jupyter Notebook
+# ==========================================
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+
+# ==========================================
+# Environment Variables & Secrets
+# ==========================================
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+credentials.json
+service-account.json
+
+# ==========================================
+# Machine Learning Models & Weights
+# ==========================================
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.h5
+*.keras
+*.safetensors
+*.gguf
+*.bin
+
+# Hugging Face Cache
+.cache/
+.cache/huggingface/
+**/.cache/huggingface/
+huggingface_cache/
+models/
+
+# ==========================================
+# Datasets & Generated Data
+# ==========================================
+data/raw/
+data/processed/
+datasets/
+*.parquet
+*.feather
+
+# ==========================================
+# Logs & Temporary Files
+# ==========================================
+*.log
+logs/
+tmp/
+temp/
+*.tmp
+
+# ==========================================
+# Testing & Coverage
+# ==========================================
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+
+# ==========================================
+# IDE & Editor
+# ==========================================
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# ==========================================
+# Build & Distribution
+# ==========================================
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# ==========================================
+# Experiment Tracking
+# ==========================================
+mlruns/
+wandb/
+tensorboard/
+runs/
+
+# ==========================================
+# Generated Outputs
+# ==========================================
+outputs/
+artifacts/
+checkpoints/
