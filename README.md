@@ -36,5 +36,3 @@ cp .env.example .env
 # Add your API keys to .env
 ```
  
-> Never commit `.env` files or API keys. See `.env.example` for required variables.
- 
